@@ -1,0 +1,20 @@
+[
+  {
+    "id": "SC-E",
+    "entity": "https://east-school.example.invalid/idp",
+    "channel": "registry-a",
+    "allowed_scope": "teacher"
+  },
+  {
+    "id": "SC-W",
+    "entity": "https://west-school.example.invalid/idp",
+    "channel": "registry-a",
+    "allowed_scope": "teacher"
+  },
+  {
+    "id": "SC-X",
+    "entity": "https://other-school.example.invalid/idp",
+    "channel": "registry-b",
+    "allowed_scope": "teacher"
+  }
+]

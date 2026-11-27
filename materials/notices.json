@@ -1,0 +1,18 @@
+[
+  {
+    "id": "N-1",
+    "school": "SC-E",
+    "key": "school-old",
+    "from_time": 640,
+    "received_at": 600,
+    "kind": "plan_overlap"
+  },
+  {
+    "id": "N-2",
+    "school": "SC-E",
+    "key": "school-old",
+    "from_time": 620,
+    "received_at": 620,
+    "kind": "stop"
+  }
+]

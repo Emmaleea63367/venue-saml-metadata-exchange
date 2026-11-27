@@ -1,0 +1,60 @@
+{
+  "schools": {
+    "fields": [
+      "id",
+      "entity",
+      "channel",
+      "allowed_scope"
+    ],
+    "references": {}
+  },
+  "venues": {
+    "fields": [
+      "id",
+      "entity",
+      "callback",
+      "schools",
+      "scope"
+    ],
+    "references": {}
+  },
+  "deployments": {
+    "fields": [
+      "id",
+      "venue",
+      "channel",
+      "serial",
+      "at",
+      "action"
+    ],
+    "references": {
+      "venue": "venues"
+    }
+  },
+  "notices": {
+    "fields": [
+      "id",
+      "school",
+      "key",
+      "from_time",
+      "received_at",
+      "kind"
+    ],
+    "references": {
+      "school": "schools"
+    }
+  },
+  "drafts": {
+    "fields": [
+      "id",
+      "venue",
+      "school",
+      "subject",
+      "creator_reference"
+    ],
+    "references": {
+      "venue": "venues",
+      "school": "schools"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "D-1",
+    "venue": "east",
+    "channel": "registry-a",
+    "serial": 17,
+    "at": 600,
+    "action": "active"
+  },
+  {
+    "id": "D-2",
+    "venue": "west",
+    "channel": "registry-a",
+    "serial": 17,
+    "at": 600,
+    "action": "active"
+  },
+  {
+    "id": "D-3",
+    "venue": "east",
+    "channel": "registry-a",
+    "serial": 18,
+    "at": 611,
+    "action": "received"
+  },
+  {
+    "id": "D-4",
+    "venue": "east",
+    "channel": "registry-a",
+    "serial": 18,
+    "at": 612,
+    "action": "active"
+  },
+  {
+    "id": "D-5",
+    "venue": "west",
+    "channel": "registry-a",
+    "serial": 18,
+    "at": 610,
+    "action": "received"
+  },
+  {
+    "id": "D-6",
+    "venue": "west",
+    "channel": "registry-a",
+    "serial": 17,
+    "at": 622,
+    "action": "active"
+  }
+]

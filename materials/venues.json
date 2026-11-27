@@ -1,0 +1,22 @@
+[
+  {
+    "id": "east",
+    "entity": "https://east.example.invalid/sp",
+    "callback": "https://east.example.invalid/acs",
+    "schools": [
+      "SC-E",
+      "SC-W"
+    ],
+    "scope": "teacher"
+  },
+  {
+    "id": "west",
+    "entity": "https://west.example.invalid/sp",
+    "callback": "https://west.example.invalid/acs",
+    "schools": [
+      "SC-E",
+      "SC-W"
+    ],
+    "scope": "teacher"
+  }
+]

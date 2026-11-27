@@ -1,0 +1,17 @@
+[
+  {
+    "channel": "registry-a",
+    "certificate": "registry-a.crt",
+    "entities": [
+      "https://east-school.example.invalid/idp",
+      "https://west-school.example.invalid/idp"
+    ]
+  },
+  {
+    "channel": "registry-b",
+    "certificate": "registry-b.crt",
+    "entities": [
+      "https://other-school.example.invalid/idp"
+    ]
+  }
+]

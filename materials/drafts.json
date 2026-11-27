@@ -1,0 +1,23 @@
+[
+  {
+    "id": "B-3",
+    "venue": "east",
+    "school": "SC-E",
+    "subject": "local-e-11",
+    "creator_reference": "old-east"
+  },
+  {
+    "id": "B-4",
+    "venue": "west",
+    "school": "SC-E",
+    "subject": "local-e-11",
+    "creator_reference": "old-west"
+  },
+  {
+    "id": "B-5",
+    "venue": "west",
+    "school": "SC-W",
+    "subject": "local-w-31",
+    "creator_reference": "west-other"
+  }
+]
